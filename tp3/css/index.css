@@ -1,0 +1,171 @@
+/* ===== Cartes ===== */
+.card {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.98);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.2);
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+}
+
+.card:hover .card-icon {
+    transform: scale(1.1);
+}
+
+.card-title {
+    font-size: 1.25rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #666;
+    font-weight: 600;
+}
+
+.card-value {
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin: 0.5rem 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ===== Texte et liens ===== */
+a {
+    color: #667eea;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #764ba2;
+    text-decoration: underline;
+}
+
+.content {
+    color: #555;
+}
+
+.content p {
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.content i {
+    font-size: 1.1rem;
+}
+
+.subtitle {
+    color: #333 !important;
+}
+
+.title.is-2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+/* ===== Dropdown ===== */
+.dropdown-menu {
+    background: rgba(255, 255, 255, 0.98);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-item {
+    color: #333;
+    transition: all 0.2s ease;
+    padding: 0.75rem 1rem;
+}
+
+.dropdown-item:hover {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+    color: #667eea;
+}
+
+.dropdown-item.has-text-danger:hover {
+    color: #f14668;
+}
+
+.dropdown-divider {
+    background-color: #e0e0e0;
+    margin: 0.5rem 0;
+}
+
+/* ===== Animations et transitions ===== */
+.button,
+.input,
+.box,
+.card {
+    transition: all 0.3s ease;
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 768px) {
+    .box {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+
+    .box .title {
+        font-size: 1.5rem;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+    }
+
+    .buttons .button {
+        flex-grow: 1;
+        min-width: 120px;
+    }
+
+    .card-value {
+        font-size: 1.4rem;
+    }
+
+    .title.is-2 {
+        font-size: 1.8rem;
+    }
+
+    .stats-cards {
+        margin-top: 1.5rem;
+    }
+
+    .stats-cards .column {
+        margin-bottom: 1rem;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .box {
+        padding: 1.25rem;
+    }
+
+    .navbar {
+        padding: 0.5rem;
+    }
+
+    .footer {
+        padding: 1rem;
+    }
+
+    .field {
+        margin-bottom: 1.25rem;
+    }
+}

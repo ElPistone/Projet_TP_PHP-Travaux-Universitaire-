@@ -1,0 +1,514 @@
+/**
+ * ============================================================================
+ * Styles globaux - MonSite
+ * ============================================================================
+ * Styles partagés pour toutes les pages
+ */
+
+/* ===== Reset et base ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* ===== Navigation ===== */
+.navbar {
+    background: rgba(255, 255, 255, 0.1) !important;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+    z-index: 100;
+}
+
+.navbar-brand .navbar-item {
+    color: white !important;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand .navbar-item:hover {
+    transform: scale(1.05);
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.navbar-item {
+    color: rgba(255, 255, 255, 0.8) !important;
+    transition: all 0.3s ease;
+}
+
+.navbar-item:hover {
+    color: white !important;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+
+.navbar-item.is-active {
+    color: white !important;
+    background: rgba(255, 255, 255, 0.15) !important;
+    border-radius: 4px;
+}
+
+/* ===== Tags et Buttons ===== */
+.tag.is-light {
+    background: rgba(255, 255, 255, 0.2) !important;
+    color: white !important;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+.tag.is-light:hover {
+    background: rgba(255, 255, 255, 0.3) !important;
+}
+
+.button.is-light {
+    background: rgba(255, 255, 255, 0.2) !important;
+    color: white !important;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+    border-radius: 6px;
+}
+
+.button.is-light:hover {
+    background: rgba(255, 255, 255, 0.3) !important;
+    border-color: white;
+    transform: translateY(-2px);
+}
+
+.button.is-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    padding: 12px 24px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    color: white !important;
+}
+
+.button.is-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.5);
+}
+
+.button.is-primary:active {
+    transform: translateY(0);
+}
+
+.button.is-link {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    color: white !important;
+}
+
+.button.is-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+}
+
+/* ===== Contenu principal ===== */
+.hero {
+    flex-grow: 1;
+}
+
+.box {
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    animation: slideUp 0.5s ease-out;
+    background: rgba(255, 255, 255, 0.98) !important;
+    padding: 2.5rem;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.box .title {
+    color: #333;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ===== Cartes ===== */
+.card {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.98);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.2);
+}
+
+.card-content {
+    padding: 1.5rem;
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+}
+
+.card:hover .card-icon {
+    transform: scale(1.1);
+}
+
+.card-title {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #666;
+    font-weight: 600;
+}
+
+.card-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0.5rem 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ===== Formulaire ===== */
+.field {
+    margin-bottom: 1.5rem;
+}
+
+.field:last-of-type {
+    margin-bottom: 2rem;
+}
+
+.label {
+    color: #555;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    font-size: 0.95rem;
+}
+
+.input,
+.textarea,
+.select select {
+    border-radius: 8px;
+    border: 2px solid #e0e0e0;
+    transition: all 0.3s ease;
+    padding: 12px 14px;
+    font-size: 0.95rem;
+    background: white;
+}
+
+.input:hover,
+.textarea:hover,
+.select select:hover {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.input:focus,
+.textarea:focus,
+.select select:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+    outline: none;
+}
+
+.control.has-icons-left .icon {
+    color: #667eea;
+    transition: all 0.3s ease;
+}
+
+.input:focus ~ .icon {
+    color: #764ba2;
+}
+
+.help {
+    color: #999;
+    font-size: 0.85rem;
+    margin-top: 0.3rem;
+}
+
+/* ===== Messages et notifications ===== */
+.notification {
+    border-radius: 8px;
+    border-left: 4px solid;
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.notification.is-danger {
+    border-left-color: #f14668;
+    background: #fff5f7;
+    color: #cd0070;
+}
+
+.notification.is-warning {
+    border-left-color: #ffdd57;
+    background: #fffbeb;
+    color: #946c00;
+}
+
+.notification.is-success {
+    border-left-color: #48c774;
+    background: #f1f9f6;
+    color: #217a3f;
+}
+
+.notification.is-success a {
+    color: #217a3f;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.notification.is-primary {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%) !important;
+    border-left-color: #667eea;
+    border-radius: 8px;
+}
+
+.notification .subtitle {
+    color: #333 !important;
+}
+
+.notification p {
+    color: #555 !important;
+}
+
+.notification ul {
+    margin-left: 1.5rem;
+}
+
+.notification li {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+.notification .delete {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.notification .delete:hover {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Messages ===== */
+.message {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    border-radius: 6px;
+    animation: slideDown 0.3s ease-out;
+}
+
+.message-body {
+    padding: 1rem 1.5rem;
+    color: #333;
+}
+
+/* ===== Texte et liens ===== */
+a {
+    color: #667eea;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #764ba2;
+    text-decoration: underline;
+}
+
+.content {
+    color: #555;
+}
+
+.content p {
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.content i {
+    font-size: 1.1rem;
+}
+
+.subtitle {
+    color: #333 !important;
+}
+
+.title.is-2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+
+/* ===== Dropdown ===== */
+.dropdown-menu {
+    background: rgba(255, 255, 255, 0.98);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-item {
+    color: #333;
+    transition: all 0.2s ease;
+    padding: 0.75rem 1rem;
+}
+
+.dropdown-item:hover {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+    color: #667eea;
+}
+
+.dropdown-item.has-text-danger:hover {
+    color: #f14668;
+}
+
+.dropdown-divider {
+    background-color: #e0e0e0;
+    margin: 0.5rem 0;
+}
+
+/* ===== Animations et transitions ===== */
+.button,
+.input,
+.box,
+.card {
+    transition: all 0.3s ease;
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 768px) {
+    .box {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+
+    .box .title {
+        font-size: 1.5rem;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+    }
+
+    .buttons .button {
+        flex-grow: 1;
+        min-width: 120px;
+    }
+
+    .card-value {
+        font-size: 1.4rem;
+    }
+
+    .title.is-2 {
+        font-size: 1.8rem;
+    }
+
+    .stats-cards {
+        margin-top: 1.5rem;
+    }
+
+    .stats-cards .column {
+        margin-bottom: 1rem;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .box {
+        padding: 1.25rem;
+    }
+
+    .navbar {
+        padding: 0.5rem;
+    }
+
+    .footer {
+        padding: 1rem;
+    }
+
+    .field {
+        margin-bottom: 1.25rem;
+    }
+}
+
+/* ===== Footer ===== */
+.footer {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    color: rgba(255, 255, 255, 0.8) !important;
+    padding: 2rem 1.5rem;
+    margin-top: auto;
+}
+
+.footer .content {
+    margin-bottom: 0;
+}
+
+.footer p {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.footer strong {
+    color: white !important;
+}
+
+.footer a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
