@@ -8,9 +8,9 @@ Les exercices couvrent la manipulation du langage, le traitement de formulaires,
 ## 📁 Structure du projet
 
 source/
- ├── TP1/   → Initiation au langage PHP
- ├── TP2/   → Formulaires + MySQL
- └── TP3/   → Authentification + sessions + MySQL
+ - ├── TP1/   → Initiation au langage PHP
+ - ├── TP2/   → Formulaires + MySQL
+ - └── TP3/   → Authentification + sessions + MySQL
 
 ---
 
@@ -53,12 +53,10 @@ source/
 
 1. Installer un environnement local type :
    - WAMP / XAMPP / LAMP / MAMP
-2. Placer le dossier `source/` dans le répertoire web :
+2. Placer le dossier télécharger(après extraction) dans le répertoire web :
    - Exemple Windows : `www/` ou `htdocs/`
 3. Démarrer Apache + MySQL
 4. Importer les bases MySQL nécessaires (TP2, TP3)
-5. Accéder via :
-
 ---
 
 ## 📦 Pré-requis
@@ -73,5 +71,6 @@ source/
 ## 📚 À propos
 
 Ces travaux ont pour but d’introduire progressivement aux concepts backend fondamentaux en PHP, en allant de la simple exécution au système d’authentification.
+
 
 
